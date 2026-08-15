@@ -1,7 +1,7 @@
 /**
- * Brand SVG icons of the integrations directory, sourced from
- * https://logos.lndev.me (icon variants, not wordmarks). Monochrome dark
- * fills are converted to currentColor so they adapt to the theme.
+ * Brand SVG icons of the integrations directory (icon variants, not
+ * wordmarks). Monochrome dark fills are converted to currentColor so they
+ * adapt to the theme.
  */
 
 interface LogoProps {

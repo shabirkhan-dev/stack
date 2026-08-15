@@ -63,7 +63,7 @@ export default function AccountConnections() {
                      <>
                         GitHub
                         <span className="text-xs text-muted-foreground font-normal">
-                           · @ln-dev7
+                           · @shabirkhan-dev
                         </span>
                      </>
                   }

@@ -10,8 +10,6 @@
 
 Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows tracking of issues, projects and teams with a modern, responsive UI.
 
-> The BaseUI code is available on [Square UI Pro](https://pro.lndevui.com/templates/circle-baseui).
-
 ## 🛠️ Technologies
 
 - **Framework**: [Next.js](https://nextjs.org/)
@@ -22,28 +20,18 @@ Project management interface inspired by Linear. Built with Next.js and shadcn/u
 ### 📦 Installation
 
 ```shell
-git clone https://github.com/ln-dev7/circle.git
-cd circle
+git clone https://github.com/shabirkhan-dev/stack.git
+cd stack
 ```
 
 ### Install dependencies
 
 ```shell
-pnpm install
+bun install
 ```
 
 ### Start the development server
 
 ```shell
-pnpm dev
+bun dev
 ```
-
-## Star History
-
-<a href="https://www.star-history.com/#ln-dev7/circle&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ln-dev7/circle&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ln-dev7/circle&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ln-dev7/circle&type=Date" />
- </picture>
-</a>
